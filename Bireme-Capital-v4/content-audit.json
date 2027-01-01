@@ -1,0 +1,1066 @@
+{
+  "profile": "finance",
+  "firmType": "hedge",
+  "issue": 0,
+  "template": "finance-bireme-capital",
+  "production": false,
+  "business": {
+    "name": "Bireme Capital"
+  },
+  "hero": {
+    "headline": "Fundamental value. Independent thinking.",
+    "subhead": "An investment approach grounded in bottom-up equity research, examining the distance between market prices and underlying business value."
+  },
+  "sections": [
+    {
+      "title": "Fundamental Value",
+      "body": "The strategy examines publicly traded equities through a value-oriented lens. Research focuses on where behavioral and structural market inefficiencies can create differences between price and intrinsic value."
+    },
+    {
+      "title": "Research and perspectives",
+      "body": "Explore the firm’s investor letters, market commentary and long-form investment theses, alongside observations from the chief investment officer."
+    },
+    {
+      "title": "The co-founders",
+      "body": "Ryan Ballentine is co-founder and chief executive officer, with responsibility for business operations, infrastructure and analysis. Evan Tindell is co-founder and chief investment officer, overseeing investment strategy and Fundamental Value research."
+    }
+  ],
+  "evidence": {
+    "business.name": {
+      "text": "Bireme Capital",
+      "url": "https://www.biremecapital.com/",
+      "quote": "Bireme Capital homepage title"
+    },
+    "hero.headline": {
+      "text": "Fundamental value. Independent thinking.",
+      "url": "https://www.biremecapital.com/",
+      "quote": "Fundamental Value; value-oriented, bottom-up analysis"
+    },
+    "hero.subhead": {
+      "text": "An investment approach grounded in bottom-up equity research, examining the distance between market prices and underlying business value.",
+      "url": "https://www.biremecapital.com/",
+      "quote": "Bottom-up analysis and gap between intrinsic value and market price"
+    },
+    "sections.0.title": {
+      "text": "Fundamental Value",
+      "url": "https://www.biremecapital.com/",
+      "quote": "Fundamental Value"
+    },
+    "sections.0.body": {
+      "text": "The strategy examines publicly traded equities through a value-oriented lens. Research focuses on where behavioral and structural market inefficiencies can create differences between price and intrinsic value.",
+      "url": "https://www.biremecapital.com/",
+      "quote": "Investor behavioral biases or structural inefficiencies"
+    },
+    "sections.1.title": {
+      "text": "Research and perspectives",
+      "url": "https://www.biremecapital.com/",
+      "quote": "Blog; CIO Corner"
+    },
+    "sections.1.body": {
+      "text": "Explore the firm’s investor letters, market commentary and long-form investment theses, alongside observations from the chief investment officer.",
+      "url": "https://www.biremecapital.com/",
+      "quote": "Quarterly letters, portfolio commentary, investment theses and CIO notes"
+    },
+    "sections.2.title": {
+      "text": "The co-founders",
+      "url": "https://www.biremecapital.com/about-us.html",
+      "quote": "Both named as co-founders"
+    },
+    "sections.2.body": {
+      "text": "Ryan Ballentine is co-founder and chief executive officer, with responsibility for business operations, infrastructure and analysis. Evan Tindell is co-founder and chief investment officer, overseeing investment strategy and Fundamental Value research.",
+      "url": "https://www.biremecapital.com/about-us.html",
+      "quote": "Ryan: CEO, operations, software, analysis. Evan: CIO, strategy, research."
+    },
+    "contact.description": {
+      "text": "For firm information and inquiries, use Bireme Capital’s official contact page.",
+      "url": "https://www.biremecapital.com/contact.html",
+      "quote": "Official contact page"
+    },
+    "contact.url": {
+      "text": "https://www.biremecapital.com/contact.html",
+      "url": "https://www.biremecapital.com/contact.html",
+      "quote": "Official contact page URL"
+    }
+  },
+  "needs": [
+    "Firm approval and brand asset permissions",
+    "Verify headcount and ownership",
+    "Compliance review before any production use"
+  ],
+  "contact": {
+    "description": "For firm information and inquiries, use Bireme Capital’s official contact page.",
+    "url": "https://www.biremecapital.com/contact.html"
+  },
+  "research": [
+    {
+      "date": "2026-11-18",
+      "category": "Investor letter",
+      "title": "3Q26 FV Letter: Going AI-Native",
+      "description": "Quarterly market and portfolio discussion, with a focus on how artificial intelligence is changing the investment process.",
+      "url": "https://www.biremecapital.com/blog/3q26-fv-letter"
+    },
+    {
+      "date": "2026-08-21",
+      "category": "Investment thesis",
+      "title": "Moderna: An Atypical Investment with an Asymmetric Payoff",
+      "description": "A retrospective on an unconventional biotechnology investment following clinical trial results.",
+      "url": "https://www.biremecapital.com/blog/moderna-an-atypical-investment-with-an-asymmetric-payoff"
+    },
+    {
+      "date": "2026-06-15",
+      "category": "Investor letter",
+      "title": "Fundamental Value: Tenth Anniversary Letter",
+      "description": "A decade of writing revisited through the lens of contrarian value investing and changing market conditions.",
+      "url": "https://www.biremecapital.com/blog/fundamental-value-tenth-anniversary-letter"
+    },
+    {
+      "date": "2026-03-06",
+      "category": "Investor letter",
+      "title": "The End of American Exceptionalism",
+      "description": "A discussion of US equity valuations, international opportunities and the firm’s differentiated positioning.",
+      "url": "https://www.biremecapital.com/blog/the-end-of-american-exceptionalism"
+    },
+    {
+      "date": "2025-04-09",
+      "category": "Market commentary",
+      "title": "April 2025 Tariff Turmoil",
+      "description": "An assessment of trade policy and what the changing market environment meant for the portfolio at the time.",
+      "url": "https://www.biremecapital.com/blog/april-2025-tariff-turmoil"
+    },
+    {
+      "date": "2024-10-01",
+      "category": "Investment thesis",
+      "title": "Japan: Anchoring Bias Writ Large",
+      "description": "An exploration of why Japanese equities may trade at discounts despite the country’s economic and industrial strengths.",
+      "url": "https://www.biremecapital.com/blog/japan-anchoring-bias-writ-large"
+    },
+    {
+      "date": "2024-06-21",
+      "category": "Investor letter",
+      "title": "May 2024 Investor Letter",
+      "description": "A discussion of underperformance, international equity exposure and the US short portfolio.",
+      "url": "https://www.biremecapital.com/blog/may-2024-investor-letter"
+    },
+    {
+      "date": "2024-01-31",
+      "category": "Investor letter",
+      "title": "December 2023 Investor Letter",
+      "description": "The year-end portfolio and market review.",
+      "url": "https://www.biremecapital.com/blog/december-2023-investor-letter"
+    },
+    {
+      "date": "2023-06-27",
+      "category": "Investor letter",
+      "title": "May 2023 Investor Letter",
+      "description": "A review of the first five months of 2023 and the firm’s approach to publishing investment letters.",
+      "url": "https://www.biremecapital.com/blog/may-2023-investor-letter"
+    },
+    {
+      "date": "2022-11-23",
+      "category": "Investment thesis",
+      "title": "Pounding the table on META",
+      "description": "A historical investment thesis examining structural and behavioral drivers of investor pessimism.",
+      "url": "https://www.biremecapital.com/blog/pounding-the-table-on-meta"
+    }
+  ],
+  "cioPosts": [
+    {
+      "date": "2026-10-21",
+      "category": "CIO commentary",
+      "title": "Catalysts are overrated",
+      "description": "Airtel Money’s listing provides a case study in the distinction between a market catalyst and the underlying economics of a business.",
+      "url": "https://www.biremecapital.com/cio-corner/catalysts-are-overrated"
+    },
+    {
+      "date": "2026-08-18",
+      "category": "CIO commentary",
+      "title": "Return of the CIO Corner: Timeshares (HGV)",
+      "description": "Examines the valuation gap between timeshare operators and hotel franchise companies, including growth, capital needs and business complexity.",
+      "url": "https://www.biremecapital.com/cio-corner/return-of-the-cio-corner-timeshares-hgv"
+    }
+  ],
+  "media": [
+    {
+      "date": "2026-08-11",
+      "category": "Hedge Fund Alpha",
+      "title": "Evan Tindell on two stock ideas",
+      "url": "https://hedgefundalpha.com/hidden-value-stock/evan-tindell-bireme-capital/"
+    },
+    {
+      "date": "2026-06-30",
+      "category": "Capital Alliance Podcast",
+      "title": "From professional poker to investing",
+      "url": "https://www.buzzsprout.com/2597805/episodes/19424864-from-pro-poker-to-a-155m-fund-evan-tindell-s-investing-playbook"
+    },
+    {
+      "date": "2026-04-24",
+      "category": "The Business Brew",
+      "title": "Conversation with Evan Tindell",
+      "url": "https://creators.spotify.com/pod/profile/william-brewster1/episodes/Evan-Tindell-e3id5ua"
+    },
+    {
+      "date": "2025-11-07",
+      "category": "1BasisPoint",
+      "title": "Where value still lives",
+      "url": "https://www.1bps.us/interviews/where-value-still-lives-evan-tindell"
+    },
+    {
+      "date": "2025-09-22",
+      "category": "The Special Situations Report",
+      "title": "Investor biases and a look at Lyft",
+      "url": "https://open.spotify.com/episode/3gGjFptLpkTP223AZVOCfp"
+    },
+    {
+      "date": "2025-03-28",
+      "category": "Making Markets",
+      "title": "Value investing in 2025",
+      "url": "https://podcasts.apple.com/us/podcast/evan-tindell-value-investing-in-2025-making-markets-ep-57/id1594407589?i=1000701214434"
+    }
+  ],
+  "founders": [
+    {
+      "name": "Ryan Ballentine",
+      "role": "Co-founder and Chief Executive Officer",
+      "initials": "RB",
+      "focus": "Operations, technology and analysis",
+      "bio": [
+        "Ryan oversees firm operations, software infrastructure and business development. His investment work includes quantitative and macroeconomic analysis.",
+        "Before founding Bireme, he spent seven years as an investment analyst at Ballentine Capital, developing and implementing algorithmic trading strategies.",
+        "He earned a BS in Finance from MIT in 2009, where he captained the hockey and lacrosse teams."
+      ],
+      "source": "https://www.biremecapital.com/about-us.html"
+    },
+    {
+      "name": "Evan Tindell",
+      "role": "Co-founder and Chief Investment Officer",
+      "initials": "ET",
+      "focus": "Research and portfolio management",
+      "bio": [
+        "Evan directs investment strategy across the firm and leads bottom-up research and portfolio management for Fundamental Value.",
+        "He spent seven years as the lead equity analyst at Ballentine Capital, a value-oriented long/short equity fund. Before that, he played professional poker for three years.",
+        "He earned a BS in Mechanical Engineering from MIT in 2007 and was a four-time All-American tennis player."
+      ],
+      "source": "https://www.biremecapital.com/about-us.html"
+    }
+  ],
+  "resources": [
+    {
+      "title": "Fundamental Value tearsheet",
+      "description": "Official strategy performance and related context.",
+      "url": "https://fvtearsheet.biremecapital.com/"
+    },
+    {
+      "title": "Fundamental Value presentation",
+      "description": "The firm’s own investment strategy presentation.",
+      "url": "https://fv.biremecapital.com/"
+    },
+    {
+      "title": "Important disclosures",
+      "description": "The complete official disclosure document.",
+      "url": "https://www.biremecapital.com/disclaimer.html"
+    },
+    {
+      "title": "Form ADV",
+      "description": "The firm’s official adviser brochure.",
+      "url": "https://formadvpart2.biremecapital.com/"
+    },
+    {
+      "title": "Form CRS",
+      "description": "Official client relationship summary.",
+      "url": "https://drive.google.com/file/d/1EAsQ4veanDXxiCanGorfVxgg4DFRfOIw/view?usp=sharing"
+    },
+    {
+      "title": "Investing through the Pandemic",
+      "description": "A collection of letters reviewing the firm’s experience investing during the pandemic, released in February 2023.",
+      "url": "https://bireme.s3.amazonaws.com/Bireme%2BCapital%2B-%2BInvesting%2Bthrough%2Bthe%2BPandemic.pdf"
+    }
+  ],
+  "official": {
+    "home": "https://www.biremecapital.com/",
+    "research": "https://www.biremecapital.com/blog",
+    "cio": "https://www.biremecapital.com/cio-corner",
+    "press": "https://www.biremecapital.com/in-the-news.html",
+    "team": "https://www.biremecapital.com/about-us.html",
+    "contact": "https://www.biremecapital.com/contact.html",
+    "store": "https://www.biremecapital.com/store.html",
+    "phone": "813-603-2615",
+    "logo": "https://www.biremecapital.com/uploads/8/8/4/8/88488940/1472915791.png",
+    "email": "info@biremecapital.com"
+  },
+  "redesign": {
+    "version": 2,
+    "originalUrl": "https://www.biremecapital.com/",
+    "routes": [
+      "/",
+      "/strategy/",
+      "/research/",
+      "/cio/",
+      "/news/",
+      "/team/",
+      "/contact/",
+      "/disclosures/"
+    ],
+    "inventory": [
+      {
+        "id": "home",
+        "kind": "page",
+        "source": "https://www.biremecapital.com/",
+        "detail": "Homepage and strategy introduction.",
+        "importance": "required"
+      },
+      {
+        "id": "strategy",
+        "kind": "fact",
+        "source": "https://www.biremecapital.com/",
+        "detail": "Public equities, bottom-up value research, high potential internal rates of return, behavioral and structural inefficiencies, repeatable process.",
+        "importance": "required"
+      },
+      {
+        "id": "research",
+        "kind": "page",
+        "source": "https://www.biremecapital.com/blog",
+        "detail": "Investor letters and long-form investment theses.",
+        "importance": "required"
+      },
+      {
+        "id": "cio",
+        "kind": "page",
+        "source": "https://www.biremecapital.com/cio-corner",
+        "detail": "Chief investment officer commentary archive.",
+        "importance": "required"
+      },
+      {
+        "id": "media",
+        "kind": "page",
+        "source": "https://www.biremecapital.com/in-the-news.html",
+        "detail": "Press and podcast coverage.",
+        "importance": "required"
+      },
+      {
+        "id": "team",
+        "kind": "page",
+        "source": "https://www.biremecapital.com/about-us.html",
+        "detail": "About the firm and leadership.",
+        "importance": "required"
+      },
+      {
+        "id": "ryan",
+        "kind": "fact",
+        "source": "https://www.biremecapital.com/about-us.html",
+        "detail": "CEO background, responsibilities and education.",
+        "importance": "required"
+      },
+      {
+        "id": "evan",
+        "kind": "fact",
+        "source": "https://www.biremecapital.com/about-us.html",
+        "detail": "CIO background, responsibilities and education.",
+        "importance": "required"
+      },
+      {
+        "id": "contact",
+        "kind": "page",
+        "source": "https://www.biremecapital.com/contact.html",
+        "detail": "Official contact channels.",
+        "importance": "required"
+      },
+      {
+        "id": "phone",
+        "kind": "contact",
+        "source": "https://www.biremecapital.com/contact.html",
+        "detail": "Public telephone number.",
+        "importance": "required"
+      },
+      {
+        "id": "navigation",
+        "kind": "navigation",
+        "source": "https://www.biremecapital.com/",
+        "detail": "All official primary destinations, with strategy and documents promoted.",
+        "importance": "required"
+      },
+      {
+        "id": "documents",
+        "kind": "page",
+        "source": "https://www.biremecapital.com/disclaimer.html",
+        "detail": "Dedicated investor document hub with original files.",
+        "importance": "required"
+      },
+      {
+        "id": "letter-0",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/blog/3q26-fv-letter",
+        "detail": "3Q26 FV Letter: Going AI-Native",
+        "importance": "required"
+      },
+      {
+        "id": "letter-1",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/blog/moderna-an-atypical-investment-with-an-asymmetric-payoff",
+        "detail": "Moderna: An Atypical Investment with an Asymmetric Payoff",
+        "importance": "required"
+      },
+      {
+        "id": "letter-2",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/blog/fundamental-value-tenth-anniversary-letter",
+        "detail": "Fundamental Value: Tenth Anniversary Letter",
+        "importance": "required"
+      },
+      {
+        "id": "letter-3",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/blog/the-end-of-american-exceptionalism",
+        "detail": "The End of American Exceptionalism",
+        "importance": "required"
+      },
+      {
+        "id": "letter-4",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/blog/april-2025-tariff-turmoil",
+        "detail": "April 2025 Tariff Turmoil",
+        "importance": "required"
+      },
+      {
+        "id": "letter-5",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/blog/japan-anchoring-bias-writ-large",
+        "detail": "Japan: Anchoring Bias Writ Large",
+        "importance": "required"
+      },
+      {
+        "id": "letter-6",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/blog/may-2024-investor-letter",
+        "detail": "May 2024 Investor Letter",
+        "importance": "required"
+      },
+      {
+        "id": "letter-7",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/blog/december-2023-investor-letter",
+        "detail": "December 2023 Investor Letter",
+        "importance": "required"
+      },
+      {
+        "id": "letter-8",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/blog/may-2023-investor-letter",
+        "detail": "May 2023 Investor Letter",
+        "importance": "required"
+      },
+      {
+        "id": "letter-9",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/blog/pounding-the-table-on-meta",
+        "detail": "Pounding the table on META",
+        "importance": "required"
+      },
+      {
+        "id": "cio-post-0",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/cio-corner/catalysts-are-overrated",
+        "detail": "Catalysts are overrated",
+        "importance": "required"
+      },
+      {
+        "id": "cio-post-1",
+        "kind": "publication",
+        "source": "https://www.biremecapital.com/cio-corner/return-of-the-cio-corner-timeshares-hgv",
+        "detail": "Return of the CIO Corner: Timeshares (HGV)",
+        "importance": "required"
+      },
+      {
+        "id": "media-0",
+        "kind": "publication",
+        "source": "https://hedgefundalpha.com/hidden-value-stock/evan-tindell-bireme-capital/",
+        "detail": "Evan Tindell on two stock ideas",
+        "importance": "required"
+      },
+      {
+        "id": "media-1",
+        "kind": "publication",
+        "source": "https://www.buzzsprout.com/2597805/episodes/19424864-from-pro-poker-to-a-155m-fund-evan-tindell-s-investing-playbook",
+        "detail": "From professional poker to investing",
+        "importance": "required"
+      },
+      {
+        "id": "media-2",
+        "kind": "publication",
+        "source": "https://creators.spotify.com/pod/profile/william-brewster1/episodes/Evan-Tindell-e3id5ua",
+        "detail": "Conversation with Evan Tindell",
+        "importance": "required"
+      },
+      {
+        "id": "media-3",
+        "kind": "publication",
+        "source": "https://www.1bps.us/interviews/where-value-still-lives-evan-tindell",
+        "detail": "Where value still lives",
+        "importance": "required"
+      },
+      {
+        "id": "media-4",
+        "kind": "publication",
+        "source": "https://open.spotify.com/episode/3gGjFptLpkTP223AZVOCfp",
+        "detail": "Investor biases and a look at Lyft",
+        "importance": "required"
+      },
+      {
+        "id": "media-5",
+        "kind": "publication",
+        "source": "https://podcasts.apple.com/us/podcast/evan-tindell-value-investing-in-2025-making-markets-ep-57/id1594407589?i=1000701214434",
+        "detail": "Value investing in 2025",
+        "importance": "required"
+      },
+      {
+        "id": "resource-0",
+        "kind": "resource",
+        "source": "https://fvtearsheet.biremecapital.com/",
+        "detail": "Fundamental Value tearsheet",
+        "importance": "required"
+      },
+      {
+        "id": "resource-1",
+        "kind": "resource",
+        "source": "https://fv.biremecapital.com/",
+        "detail": "Fundamental Value presentation",
+        "importance": "required"
+      },
+      {
+        "id": "resource-2",
+        "kind": "legal",
+        "source": "https://www.biremecapital.com/disclaimer.html",
+        "detail": "Important disclosures",
+        "importance": "required"
+      },
+      {
+        "id": "resource-3",
+        "kind": "legal",
+        "source": "https://formadvpart2.biremecapital.com/",
+        "detail": "Form ADV",
+        "importance": "required"
+      },
+      {
+        "id": "resource-4",
+        "kind": "legal",
+        "source": "https://drive.google.com/file/d/1EAsQ4veanDXxiCanGorfVxgg4DFRfOIw/view?usp=sharing",
+        "detail": "Form CRS",
+        "importance": "required"
+      },
+      {
+        "id": "resource-5",
+        "kind": "resource",
+        "source": "https://bireme.s3.amazonaws.com/Bireme%2BCapital%2B-%2BInvesting%2Bthrough%2Bthe%2BPandemic.pdf",
+        "detail": "Investing through the Pandemic",
+        "importance": "required"
+      },
+      {
+        "id": "research-archive",
+        "kind": "resource",
+        "source": "https://www.biremecapital.com/blog",
+        "detail": "Full original archive or biographies.",
+        "importance": "required"
+      },
+      {
+        "id": "cio-archive",
+        "kind": "resource",
+        "source": "https://www.biremecapital.com/cio-corner",
+        "detail": "Full original archive or biographies.",
+        "importance": "required"
+      },
+      {
+        "id": "press-archive",
+        "kind": "resource",
+        "source": "https://www.biremecapital.com/in-the-news.html",
+        "detail": "Full original archive or biographies.",
+        "importance": "required"
+      },
+      {
+        "id": "bio-source",
+        "kind": "resource",
+        "source": "https://www.biremecapital.com/about-us.html",
+        "detail": "Full original archive or biographies.",
+        "importance": "required"
+      },
+      {
+        "id": "store",
+        "kind": "page",
+        "source": "https://www.biremecapital.com/store.html",
+        "detail": "Original merchandise catalog and checkout.",
+        "importance": "required"
+      },
+      {
+        "id": "checkout",
+        "kind": "functionality",
+        "source": "https://www.biremecapital.com/store.html",
+        "detail": "Original store checkout remains on official site.",
+        "importance": "required"
+      },
+      {
+        "id": "contact-flow",
+        "kind": "functionality",
+        "source": "https://www.biremecapital.com/contact.html",
+        "detail": "Original contact form and email remain on official site.",
+        "importance": "required"
+      },
+      {
+        "id": "firm-logo",
+        "kind": "brand",
+        "source": "https://www.biremecapital.com/uploads/8/8/4/8/88488940/1472915791.png",
+        "detail": "Original white Bireme sailboat wordmark as displayed in the official header.",
+        "importance": "required"
+      },
+      {
+        "id": "featured-in",
+        "kind": "fact",
+        "source": "https://www.biremecapital.com/",
+        "detail": "Five publications displayed in the official As featured in section.",
+        "importance": "required"
+      },
+      {
+        "id": "firm-email",
+        "kind": "contact",
+        "source": "https://www.biremecapital.com/",
+        "detail": "Public email shown on original site.",
+        "importance": "required"
+      }
+    ],
+    "coverage": [
+      {
+        "id": "home",
+        "route": "/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "home",
+        "mustInclude": [
+          "Fundamental Value",
+          "Independent thinking"
+        ]
+      },
+      {
+        "id": "strategy",
+        "route": "/strategy/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "strategy",
+        "mustInclude": [
+          "publicly traded equities",
+          "internal rates of return",
+          "behavioral",
+          "structural",
+          "repeatable"
+        ]
+      },
+      {
+        "id": "research",
+        "route": "/research/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "research",
+        "mustInclude": [
+          "Investor letters",
+          "Investment thesis"
+        ]
+      },
+      {
+        "id": "cio",
+        "route": "/cio/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "cio",
+        "mustInclude": [
+          "CIO Corner",
+          "Evan Tindell"
+        ]
+      },
+      {
+        "id": "media",
+        "route": "/news/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "media",
+        "mustInclude": [
+          "In the news",
+          "Hedge Fund Alpha"
+        ]
+      },
+      {
+        "id": "team",
+        "route": "/team/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "team",
+        "mustInclude": [
+          "Ryan Ballentine",
+          "Evan Tindell"
+        ]
+      },
+      {
+        "id": "ryan",
+        "route": "/team/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "ryan",
+        "mustInclude": [
+          "Ryan Ballentine",
+          "software infrastructure",
+          "seven years",
+          "MIT in 2009",
+          "algorithmic trading"
+        ]
+      },
+      {
+        "id": "evan",
+        "route": "/team/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "evan",
+        "mustInclude": [
+          "Evan Tindell",
+          "portfolio management",
+          "professional poker",
+          "MIT in 2007",
+          "All-American"
+        ]
+      },
+      {
+        "id": "contact",
+        "route": "/contact/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "contact",
+        "mustInclude": [
+          "813-603-2615",
+          "Official contact page"
+        ]
+      },
+      {
+        "id": "phone",
+        "route": "/contact/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "phone",
+        "mustInclude": [
+          "813-603-2615"
+        ]
+      },
+      {
+        "id": "navigation",
+        "route": "/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "navigation",
+        "mustInclude": [
+          "Fundamental Value",
+          "Investor letters",
+          "CIO Corner",
+          "In the news",
+          "About us",
+          "Contact",
+          "Store"
+        ]
+      },
+      {
+        "id": "documents",
+        "route": "/disclosures/",
+        "method": "native",
+        "reason": "Visible page content in the redesigned information architecture.",
+        "marker": "documents",
+        "mustInclude": [
+          "Important disclosures",
+          "Form ADV",
+          "Form CRS"
+        ]
+      },
+      {
+        "id": "letter-0",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog/3q26-fv-letter"
+      },
+      {
+        "id": "letter-1",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog/moderna-an-atypical-investment-with-an-asymmetric-payoff"
+      },
+      {
+        "id": "letter-2",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog/fundamental-value-tenth-anniversary-letter"
+      },
+      {
+        "id": "letter-3",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog/the-end-of-american-exceptionalism"
+      },
+      {
+        "id": "letter-4",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog/april-2025-tariff-turmoil"
+      },
+      {
+        "id": "letter-5",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog/japan-anchoring-bias-writ-large"
+      },
+      {
+        "id": "letter-6",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog/may-2024-investor-letter"
+      },
+      {
+        "id": "letter-7",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog/december-2023-investor-letter"
+      },
+      {
+        "id": "letter-8",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog/may-2023-investor-letter"
+      },
+      {
+        "id": "letter-9",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog/pounding-the-table-on-meta"
+      },
+      {
+        "id": "cio-post-0",
+        "route": "/cio/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/cio-corner/catalysts-are-overrated"
+      },
+      {
+        "id": "cio-post-1",
+        "route": "/cio/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/cio-corner/return-of-the-cio-corner-timeshares-hgv"
+      },
+      {
+        "id": "media-0",
+        "route": "/news/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://hedgefundalpha.com/hidden-value-stock/evan-tindell-bireme-capital/"
+      },
+      {
+        "id": "media-1",
+        "route": "/news/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.buzzsprout.com/2597805/episodes/19424864-from-pro-poker-to-a-155m-fund-evan-tindell-s-investing-playbook"
+      },
+      {
+        "id": "media-2",
+        "route": "/news/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://creators.spotify.com/pod/profile/william-brewster1/episodes/Evan-Tindell-e3id5ua"
+      },
+      {
+        "id": "media-3",
+        "route": "/news/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.1bps.us/interviews/where-value-still-lives-evan-tindell"
+      },
+      {
+        "id": "media-4",
+        "route": "/news/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://open.spotify.com/episode/3gGjFptLpkTP223AZVOCfp"
+      },
+      {
+        "id": "media-5",
+        "route": "/news/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://podcasts.apple.com/us/podcast/evan-tindell-value-investing-in-2025-making-markets-ep-57/id1594407589?i=1000701214434"
+      },
+      {
+        "id": "resource-0",
+        "route": "/strategy/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://fvtearsheet.biremecapital.com/"
+      },
+      {
+        "id": "resource-1",
+        "route": "/strategy/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://fv.biremecapital.com/"
+      },
+      {
+        "id": "resource-2",
+        "route": "/disclosures/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/disclaimer.html"
+      },
+      {
+        "id": "resource-3",
+        "route": "/disclosures/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://formadvpart2.biremecapital.com/"
+      },
+      {
+        "id": "resource-4",
+        "route": "/disclosures/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://drive.google.com/file/d/1EAsQ4veanDXxiCanGorfVxgg4DFRfOIw/view?usp=sharing"
+      },
+      {
+        "id": "resource-5",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://bireme.s3.amazonaws.com/Bireme%2BCapital%2B-%2BInvesting%2Bthrough%2Bthe%2BPandemic.pdf"
+      },
+      {
+        "id": "research-archive",
+        "route": "/research/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/blog"
+      },
+      {
+        "id": "cio-archive",
+        "route": "/cio/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/cio-corner"
+      },
+      {
+        "id": "press-archive",
+        "route": "/news/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/in-the-news.html"
+      },
+      {
+        "id": "bio-source",
+        "route": "/team/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/about-us.html"
+      },
+      {
+        "id": "store",
+        "route": "/contact/",
+        "method": "linked",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/store.html"
+      },
+      {
+        "id": "checkout",
+        "route": "/contact/",
+        "method": "disabled-preview",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/store.html"
+      },
+      {
+        "id": "contact-flow",
+        "route": "/contact/",
+        "method": "disabled-preview",
+        "reason": "Original full material remains accessible on the official destination; no unofficial reproduction or transaction.",
+        "href": "https://www.biremecapital.com/contact.html"
+      },
+      {
+        "id": "firm-logo",
+        "route": "/",
+        "method": "native",
+        "reason": "Original asset URL used without redrawing or recoloring.",
+        "marker": "firm-logo",
+        "mustInclude": [
+          "Bireme Capital"
+        ]
+      },
+      {
+        "id": "featured-in",
+        "route": "/",
+        "method": "native",
+        "reason": "Original featured publication identities retained with source logos and visible names.",
+        "marker": "featured-in",
+        "mustInclude": [
+          "The Wall Street Journal",
+          "Forbes",
+          "The Washington Post",
+          "Bloomberg",
+          "Fortune"
+        ]
+      },
+      {
+        "id": "firm-email",
+        "route": "/contact/",
+        "method": "native",
+        "reason": "Display publicly listed email as text; inquiry links go to official contact page.",
+        "marker": "firm-email",
+        "mustInclude": [
+          "info@biremecapital.com"
+        ]
+      }
+    ],
+    "direction": {
+      "concept": "Quiet editorial identity with a research-first information architecture.",
+      "layout": "Navy introduction, ivory editorial reading spaces, dedicated archive lists and document hub.",
+      "signature": "Copper elliptical line motif, Georgia display typography and measured rules from the approved first concept.",
+      "rationale": "The reading experience highlights actual value-investing research and restores the primary original website routes.",
+      "references": [
+        {
+          "url": "https://www.biremecapital.com/",
+          "lesson": "Preserve the original firm-specific research, archives, biographies and documentation."
+        },
+        {
+          "url": "https://cadoc-capital.vercel.app/",
+          "lesson": "User-provided example of preserving depth and key investment details, without reproducing its appearance."
+        }
+      ]
+    },
+    "review": {}
+  },
+  "featuredIn": [
+    {
+      "name": "The Wall Street Journal",
+      "image": "https://bireme.s3.amazonaws.com/images/in-the-news/wsj.png"
+    },
+    {
+      "name": "Forbes",
+      "image": "https://bireme.s3.amazonaws.com/images/in-the-news/forbes.png"
+    },
+    {
+      "name": "The Washington Post",
+      "image": "https://bireme.s3.amazonaws.com/images/in-the-news/Washington%20Post.svg"
+    },
+    {
+      "name": "Bloomberg",
+      "image": "https://bireme.s3.amazonaws.com/images/in-the-news/bloomberg.png"
+    },
+    {
+      "name": "Fortune",
+      "image": "https://bireme.s3.amazonaws.com/images/in-the-news/fortune.png"
+    }
+  ]
+}
